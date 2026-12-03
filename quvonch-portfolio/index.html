@@ -1,252 +1,184 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="uz">
 <head>
-  <meta charset="UTF-8"/>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Quvonch | Portfolio</title>
-  <link rel="stylesheet" href="style.css"/>
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet"/>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f3ef">
+  <meta name="description" content="Quvonch — AI enthusiast, videograf va ijodkor portfoliosi.">
+  <title>Quvonch — AI & Video Creator</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Manrope:wght@500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
-<!-- CURSOR -->
-<div class="cursor" id="cursor"></div>
-<div class="cursor-blur" id="cursorBlur"></div>
-
-<!-- PARTICLES -->
-<canvas id="particles"></canvas>
-
-<!-- NAV -->
-<nav class="navbar" id="navbar">
-  <div class="nav-logo">Quvonch<span>.</span></div>
-  <ul class="nav-links">
-    <li><a href="#home">Bosh</a></li>
-    <li><a href="#about">Haqimda</a></li>
-    <li><a href="#skills">Skills</a></li>
-    <li><a href="#goals">Maqsad</a></li>
-    <li><a href="#contact">Aloqa</a></li>
-  </ul>
-  <div class="nav-cta"><a href="#contact">Bog'lanish →</a></div>
-  <div class="hamburger" onclick="toggleMenu()"><span></span><span></span><span></span></div>
-</nav>
-
-<!-- HERO -->
-<section class="hero" id="home">
-  <div class="hero-content">
-    <div class="hero-tag">
-      <span class="dot-live"></span> Yosh Talaba · Starter
-    </div>
-    <h1 class="hero-title">
-      <span class="line">Salom, men</span>
-      <span class="line gradient-text" id="typedName">Quvonch</span>
-    </h1>
-    <div class="hero-roles">
-      <span>🤖 AI Enthusiast</span>
-      <span class="sep">·</span>
-      <span>🎬 Videographer</span>
-      <span class="sep">·</span>
-      <span>🚀 Creator</span>
-    </div>
-    <p class="hero-desc">Zamonaviy AI texnologiyalari va ijodiy videografiya orqali kelajakni qurayapman.</p>
-    <div class="hero-btns">
-      <a href="#contact" class="btn-glow">Bog'lanish <span>→</span></a>
-      <a href="#about" class="btn-ghost">Ko'proq bilish</a>
-    </div>
-    <div class="hero-stats">
-      <div class="stat"><strong>AI</strong><span>Tajriba</span></div>
-      <div class="vline"></div>
-      <div class="stat"><strong>Video</strong><span>Montaj</span></div>
-      <div class="vline"></div>
-      <div class="stat"><strong>2026</strong><span>Yil</span></div>
-    </div>
-  </div>
-  <div class="hero-visual">
-    <div class="glow-ring">
-      <div class="inner-ring">
-        <div class="profile-card">
-          <div class="profile-emoji">👨‍💻</div>
-          <div class="profile-name">Quvonch</div>
-          <div class="profile-role">AI · Video</div>
-        </div>
-      </div>
-    </div>
-    <div class="float-badge b1">🤖 AI</div>
-    <div class="float-badge b2">🎬 Video</div>
-    <div class="float-badge b3">🛍️ E-com</div>
-    <div class="float-badge b4">✨ Creator</div>
-  </div>
-  <div class="scroll-hint">
-    <div class="scroll-wheel"></div>
-    <span>Pastga</span>
-  </div>
-</section>
-
-<!-- ABOUT -->
-<section class="about" id="about">
-  <div class="container">
-    <div class="sec-tag">// haqimda</div>
-    <h2 class="sec-title">Men kim<span>man?</span></h2>
-    <div class="about-grid">
-      <div class="about-card glass" data-aos>
-        <div class="card-num">01</div>
-        <div class="card-icon">🤖</div>
-        <h3>AI Tajribasi</h3>
-        <p>ChatGPT, Midjourney, Runway ML kabi zamonaviy AI vositalarni o'rganib, real loyihalarda qo'llayapman.</p>
-      </div>
-      <div class="about-card glass" data-aos>
-        <div class="card-num">02</div>
-        <div class="card-icon">🎬</div>
-        <h3>Videografer</h3>
-        <p>Video yaratish, montaj qilish va vizual kontentni professional darajada tayyorlash — mening kuchim.</p>
-      </div>
-      <div class="about-card glass" data-aos>
-        <div class="card-num">03</div>
-        <div class="card-icon">🚀</div>
-        <h3>Starter & Creator</h3>
-        <p>Hali yo'lning boshidaman, lekin har kuni o'sib, katta maqsadlar sari intilyapman.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- SKILLS -->
-<section class="skills" id="skills">
-  <div class="container">
-    <div class="sec-tag">// ko'nikmalar</div>
-    <h2 class="sec-title">Ishlatadigan <span>Vositalar</span></h2>
-    <div class="skills-wrap">
-      <div class="skill-group glass" data-aos>
-        <div class="sg-header"><span class="sg-icon">🤖</span><h3>AI Vositalar</h3></div>
-        <div class="tool-list">
-          <div class="tool">ChatGPT</div>
-          <div class="tool">Midjourney</div>
-          <div class="tool">Runway ML</div>
-          <div class="tool">ElevenLabs</div>
-          <div class="tool">Sora</div>
-        </div>
-      </div>
-      <div class="skill-group glass" data-aos>
-        <div class="sg-header"><span class="sg-icon">🎬</span><h3>Video & Montaj</h3></div>
-        <div class="tool-list">
-          <div class="tool">CapCut</div>
-          <div class="tool">Premiere Pro</div>
-          <div class="tool">After Effects</div>
-          <div class="tool">DaVinci Resolve</div>
-        </div>
-      </div>
-      <div class="skill-group glass" data-aos>
-        <div class="sg-header"><span class="sg-icon">🎨</span><h3>Dizayn & Foto</h3></div>
-        <div class="tool-list">
-          <div class="tool">Canva</div>
-          <div class="tool">Lightroom</div>
-          <div class="tool">Photoshop</div>
-          <div class="tool">Figma</div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- GOALS -->
-<section class="goals" id="goals">
-  <div class="container">
-    <div class="sec-tag">// maqsadim</div>
-    <h2 class="sec-title">Katta <span>Orzu</span></h2>
-    <div class="goal-box glass" data-aos>
-      <div class="goal-left">
-        <div class="goal-big-icon">🛍️</div>
-        <h3>Katta Onlayn Do'kon</h3>
-        <p>Kelajakda O'zbekistonda AI texnologiyalari asosida qurilgan, minglab mijozlarga xizmat ko'rsatadigan katta onlayn do'kon yaratmoqchiman.</p>
-        <div class="goal-chips">
-          <span>🤖 AI bazali</span>
-          <span>📦 Keng assortiment</span>
-          <span>🚀 Tez yetkazib berish</span>
-          <span>💳 Onlayn to'lov</span>
-        </div>
-      </div>
-      <div class="goal-right">
-        <div class="roadmap">
-          <div class="rm-item done">
-            <div class="rm-dot"><span>✓</span></div>
-            <div class="rm-text"><strong>AI o'rganish</strong><small>Boshlandi ✅</small></div>
-          </div>
-          <div class="rm-line done"></div>
-          <div class="rm-item done">
-            <div class="rm-dot"><span>✓</span></div>
-            <div class="rm-text"><strong>Portfolio yaratish</strong><small>Bajarildi ✅</small></div>
-          </div>
-          <div class="rm-line"></div>
-          <div class="rm-item active">
-            <div class="rm-dot"><span>→</span></div>
-            <div class="rm-text"><strong>Tajriba to'plash</strong><small>Jarayonda...</small></div>
-          </div>
-          <div class="rm-line"></div>
-          <div class="rm-item">
-            <div class="rm-dot"><span>○</span></div>
-            <div class="rm-text"><strong>Onlayn do'kon</strong><small>Kelajakda 🎯</small></div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- GAME -->
-<section class="game-section" id="game">
-  <div class="container">
-    <div class="sec-tag">// mini o'yin</div>
-    <h2 class="sec-title">Ko'p bosing — <span>Rekord qo'ying!</span></h2>
-    <p class="game-desc">10 soniyada necha marta bosa olasiz?</p>
-    <div class="game-box glass">
-      <div class="game-stats">
-        <div class="gs"><strong id="clickCount">0</strong><span>Bosish</span></div>
-        <div class="gs"><strong id="timeLeft">10</strong><span>Soniya</span></div>
-        <div class="gs"><strong id="bestScore">0</strong><span>Rekord</span></div>
-      </div>
-      <button class="game-btn" id="gameBtn" onclick="handleClick()">
-        <span id="gameBtnText">🚀 Boshlash uchun bosing!</span>
+  <header class="topbar">
+    <nav class="nav wrap" aria-label="Asosiy navigatsiya">
+      <a class="wordmark" href="#home" aria-label="Bosh sahifa">Quvonch<span>.</span></a>
+      <button class="menu-toggle" type="button" aria-label="Menyuni ochish" aria-expanded="false">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 8h16M4 16h16" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
       </button>
-      <div class="game-msg" id="gameMsg"></div>
-    </div>
-  </div>
-</section>
+      <div class="nav-links">
+        <a href="#about">Haqimda</a>
+        <a href="#skills">Ko‘nikmalar</a>
+        <a href="#goals">Maqsad</a>
+        <a class="nav-cta" href="#contact">Bog‘lanish <span aria-hidden="true">↗</span></a>
+      </div>
+    </nav>
+  </header>
 
-<!-- CONTACT -->
-<section class="contact" id="contact">
-  <div class="container">
-    <div class="sec-tag">// bog'lanish</div>
-    <h2 class="sec-title">Aloqaga <span>Chiqing!</span></h2>
-    <p class="contact-sub">Hamkorlik, loyiha yoki shunchaki suhbat uchun menga yozing!</p>
-    <div class="contact-grid">
-      <a href="https://t.me/ofesda" target="_blank" class="contact-card glass" data-aos>
-        <div class="cc-icon tg">✈️</div>
-        <div class="cc-info">
-          <span>Telegram</span>
-          <strong>@ofesda</strong>
+  <main>
+    <section class="hero wrap" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span>Yosh talaba · AI enthusiast</p>
+        <h1>Salom, men<br><em>Quvonch.</em></h1>
+        <p class="intro">Zamonaviy AI texnologiyalari va ijodiy videografiya orqali kelajakni qurayapman.</p>
+        <div class="hero-actions">
+          <a class="button" href="#contact">Bog‘lanish <span aria-hidden="true">↗</span></a>
+          <a class="text-link" href="#about">Ko‘proq bilish <span aria-hidden="true">→</span></a>
         </div>
-        <div class="cc-arrow">→</div>
-      </a>
-      <a href="https://instagram.com/your.quvonch" target="_blank" class="contact-card glass" data-aos>
-        <div class="cc-icon ig">📸</div>
-        <div class="cc-info">
-          <span>Instagram</span>
-          <strong>@your.quvonch</strong>
+        <div class="hero-stats">
+          <div><strong>AI</strong><span>Tajriba</span></div>
+          <i></i>
+          <div><strong>Video</strong><span>Montaj</span></div>
+          <i></i>
+          <div><strong>2026</strong><span>Yil</span></div>
         </div>
-        <div class="cc-arrow">→</div>
-      </a>
+      </div>
+
+      <div class="portrait-wrap" aria-label="Quvonch — AI va video creator">
+        <div class="portrait">
+          <div class="orb orb-main"><span>Q</span></div>
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <div class="portrait-label">
+            <strong>Quvonch</strong>
+            <span>AI · Video · Creator</span>
+          </div>
+        </div>
+        <div class="float-tag tag-one">🤖 AI</div>
+        <div class="float-tag tag-two">🎬 Video</div>
+        <div class="float-tag tag-three">🛍️ E-com</div>
+      </div>
+    </section>
+
+    <div class="ticker" aria-label="Yo'nalishlar">
+      <div class="ticker-track">
+        <span>AI vositalari</span><i></i><span>Videografiya</span><i></i><span>Montaj</span><i></i><span>Vizual kontent</span><i></i><span>AI vositalari</span><i></i><span>Videografiya</span><i></i>
+      </div>
     </div>
-  </div>
-</section>
 
-<!-- FOOTER -->
-<footer class="footer">
-  <div class="footer-inner">
-    <div class="footer-logo">Quvonch<span>.</span></div>
-    <p>"Har bir katta narsa kichik qadamdan boshlanadi." 🌟</p>
-    <p class="footer-copy">© 2026 Quvonch. Barcha huquqlar himoyalangan.</p>
-  </div>
-</footer>
+    <section class="section wrap" id="about">
+      <div class="section-heading">
+        <div>
+          <p class="kicker">Haqimda</p>
+          <h2>Men kimman?</h2>
+        </div>
+        <p class="section-note">O‘rganishga ochiq, yaxlit ishlarni yaratishga intilgan ijodkor.</p>
+      </div>
+      <div class="about-grid">
+        <article class="about-card">
+          <span class="card-num">01</span>
+          <div class="card-icon">🤖</div>
+          <h3>AI tajribasi</h3>
+          <p>ChatGPT, Midjourney, Runway ML va boshqa vositalar bilan real loyihalar yarataman.</p>
+        </article>
+        <article class="about-card">
+          <span class="card-num">02</span>
+          <div class="card-icon">🎬</div>
+          <h3>Videografer</h3>
+          <p>Video yaratish, montaj qilish va vizual kontentni professional darajada tayyorlayman.</p>
+        </article>
+        <article class="about-card">
+          <span class="card-num">03</span>
+          <div class="card-icon">🚀</div>
+          <h3>Starter & Creator</h3>
+          <p>Yo‘lning boshidaman, lekin har kuni o‘sib, katta maqsadlar sari intilaman.</p>
+        </article>
+      </div>
+    </section>
 
-<script src="script.js"></script>
+    <section class="section skills-section" id="skills">
+      <div class="wrap">
+        <div class="section-heading">
+          <div><p class="kicker">Ko‘nikmalar</p><h2>Ishlatadigan vositalar</h2></div>
+        </div>
+        <div class="skills-grid">
+          <article class="skill-card">
+            <div class="skill-head"><span>01</span><h3>AI vositalar</h3></div>
+            <div class="tool-list"><span>ChatGPT</span><span>Midjourney</span><span>Runway ML</span><span>ElevenLabs</span><span>Sora</span></div>
+          </article>
+          <article class="skill-card">
+            <div class="skill-head"><span>02</span><h3>Video & montaj</h3></div>
+            <div class="tool-list"><span>CapCut</span><span>Premiere Pro</span><span>After Effects</span><span>DaVinci Resolve</span></div>
+          </article>
+          <article class="skill-card">
+            <div class="skill-head"><span>03</span><h3>Dizayn & foto</h3></div>
+            <div class="tool-list"><span>Canva</span><span>Lightroom</span><span>Photoshop</span><span>Figma</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap" id="goals">
+      <div class="section-heading">
+        <div><p class="kicker">Maqsadim</p><h2>Katta orzu</h2></div>
+        <p class="section-note">AI texnologiyalari asosida butun O‘zbekistonga xizmat ko‘rsatadigan onlayn do‘kon.</p>
+      </div>
+      <div class="goal-card">
+        <div class="goal-copy">
+          <div class="goal-icon">🛍️</div>
+          <h3>Katta onlayn do‘kon</h3>
+          <p>Minglab mijozlarga tez, qulay va zamonaviy xizmat ko‘rsatadigan raqamli platformani yaratmoqchiman.</p>
+          <div class="goal-chips"><span>AI bazali</span><span>Keng assortiment</span><span>Tez yetkazib berish</span></div>
+        </div>
+        <ol class="roadmap">
+          <li class="done"><span>✓</span><div><strong>AI o‘rganish</strong><small>Boshlandi</small></div></li>
+          <li class="done"><span>✓</span><div><strong>Portfolio yaratish</strong><small>Bajarildi</small></div></li>
+          <li class="active"><span>→</span><div><strong>Tajriba to‘plash</strong><small>Jarayonda</small></div></li>
+          <li><span>○</span><div><strong>Onlayn do‘kon</strong><small>Kelajakda</small></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="game-section" id="game">
+      <div class="wrap game-layout">
+        <div>
+          <p class="kicker">Mini o‘yin</p>
+          <h2>Ko‘p bosing.<br><em>Rekord qo‘ying.</em></h2>
+        </div>
+        <div class="game-box">
+          <div class="game-stats">
+            <div><strong id="clickCount">0</strong><span>Bosish</span></div>
+            <div><strong id="timeLeft">10</strong><span>Soniya</span></div>
+            <div><strong id="bestScore">0</strong><span>Rekord</span></div>
+          </div>
+          <button type="button" id="gameBtn"><span id="gameBtnText">Boshlash uchun bosing</span></button>
+          <p id="gameMsg" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact wrap" id="contact">
+      <div>
+        <p class="kicker">Bog‘lanish</p>
+        <h2>Aloqaga chiqing.</h2>
+        <p class="contact-copy">Hamkorlik, loyiha yoki shunchaki suhbat uchun menga yozing.</p>
+      </div>
+      <div class="contact-links">
+        <a href="https://t.me/ofesda" target="_blank" rel="noreferrer"><span class="contact-icon">✈</span><div><small>Telegram</small><strong>@ofesda</strong></div><b>↗</b></a>
+        <a href="https://instagram.com/your.quvonch" target="_blank" rel="noreferrer"><span class="contact-icon">◎</span><div><small>Instagram</small><strong>@your.quvonch</strong></div><b>↗</b></a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner wrap">
+      <a class="wordmark" href="#home">Quvonch<span>.</span></a>
+      <p>“Har bir katta narsa kichik qadamdan boshlanadi.”</p>
+      <small>© <span id="year">2026</span> Quvonch</small>
+    </div>
+  </footer>
+  <script src="script.js"></script>
 </body>
 </html>
