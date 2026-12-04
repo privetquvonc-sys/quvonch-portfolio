@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=immersive-1">
+  <link rel="stylesheet" href="style.css?v=immersive-2">
 </head>
 <body>
   <header class="topbar">
@@ -40,16 +40,33 @@
             <span class="hero-caption">Toshkentdan, qiziqish bilan.</span>
           </div>
         </div>
-        <div class="hero-art" aria-label="Sichqoncha harakatiga javob beruvchi 3D shar">
-          <canvas id="orbCanvas" aria-hidden="true"></canvas>
+        <div class="hero-art">
+          <model-viewer
+            id="carModel"
+            src="assets/gt3/scene.gltf"
+            alt="Porsche 911 GT3 R Rennsport uch o‘lchamli modeli"
+            camera-controls
+            auto-rotate
+            auto-rotate-delay="0"
+            rotation-per-second="16deg"
+            interaction-prompt="none"
+            shadow-intensity="1.1"
+            exposure="1.15"
+            loading="eager"
+            reveal="auto">
+          </model-viewer>
           <div class="art-label art-label-top"><span class="label-dot"></span> CREATIVE MODE <span>ON</span></div>
-          <div class="art-label art-label-bottom"><span>AI</span><i></i><span>VIDEO</span><i></i><span>IDEAS</span></div>
-          <span class="art-hint">Sharga teging yoki aylantiring <span aria-hidden="true">↗</span></span>
+          <div class="art-label art-label-bottom"><span>GT3 R</span><i></i><span>Rennsport</span><i></i><span>3D</span></div>
+          <span class="art-hint">Modelni aylantiring <span aria-hidden="true">↗</span></span>
         </div>
       </div>
       <a class="scroll-cue" href="#experiments"><span class="scroll-line"></span>Pastga qarang</a>
       <div class="hero-index">01 <span>/</span> 04</div>
     </section>
+
+    <aside class="model-attribution" aria-label="3D model muallifligi va litsenziyasi">
+      <p class="wrap">This work is based on <a href="https://sketchfab.com/3d-models/porsche-911-gt3-r-rennsport-wwwvecarzcom-a589b27d8a614f79a9ba489e7a08076b" target="_blank" rel="noreferrer">“Porsche 911 GT3 R Rennsport | www.vecarz.com”</a> by <a href="https://sketchfab.com/heynic" target="_blank" rel="noreferrer">vecarz</a>, licensed under <a href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank" rel="noreferrer">CC BY-NC 4.0</a>.</p>
+    </aside>
 
     <div class="marquee" aria-label="Ijodiy yo‘nalishlar">
       <div class="marquee-track">
@@ -162,6 +179,7 @@
   <footer class="footer">
     <div class="footer-inner wrap"><a class="wordmark" href="#home">Q<span>.</span></a><p>Qiziqish bilan yaratilgan. © <span id="year">2026</span> Quvonch</p><a href="#home">Yuqoriga ↑</a></div>
   </footer>
-  <script src="script.js?v=immersive-1"></script>
+  <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.1.0/model-viewer.min.js"></script>
+  <script src="script.js?v=immersive-2"></script>
 </body>
 </html>
